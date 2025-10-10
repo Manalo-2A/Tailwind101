@@ -1,1 +1,21 @@
 @import "tailwindcss";
+
+.meow {
+    @apply bg-radial-[at_50%_75%] from-sky-200 via-blue-400 to-indigo-900 to-90% flex-col flex gap-4 m-4 p-4 shadow-xl/30 drop-shadow-xl box-decoration-slice;
+}
+.rawr {
+    @apply bg-gray-700 flex-col flex gap-4 m-4 p-4 shadow-xl/30 drop-shadow-xl box-decoration-slice xl:bg-conic from-blue-600 to-sky-400 to-50%;
+}
+.ikaw {
+    @apply text-center text-sm text-white antialiased italic font-medium tracking-normal -indent-px md:text-2xl lg:text-3xl xl:text-4xl;
+}
+.lang {
+    @apply text-sm text-center text-blue-200 font-mono md:text-2xl lg:text-3xl xl:text-4xl;
+}
+.Land {
+    @apply bg-amber-200 m-4 p-4 shadow-xl/30 drop-shadow-xl text-center;
+}
+
+.Thai {
+    @apply bg-amber-200 m-4 p-4 shadow-xl/30 drop-shadow-xl text-center;
+}
